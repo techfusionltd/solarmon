@@ -38,9 +38,13 @@ Easily monitor your solar energy right from your Mac's menubar.
 
 Monitor your inverter on the go with our Android application.
 
-|                                                               Dashboard                                                               |                                                                                       Settings                                                                                       |
-| :-----------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
-| <img width="300" alt="Android App Dashboard" src="https://github.com/user-attachments/assets/382ff93b-0989-4be6-9e85-a1cfcaec46b6" /> | <img width="1344" height="2992" alt="Snapzy_clipboard_91FB11D3-8B42-4EE6-97AF-80155A9A0753" src="https://github.com/user-attachments/assets/2fb591fb-e144-44da-be7d-a5e58a13bf15" /> |
+**Dashboard:**
+
+<img width="300" alt="Android App Dashboard" src="https://github.com/user-attachments/assets/382ff93b-0989-4be6-9e85-a1cfcaec46b6" />
+
+**Settings:**
+
+<img width="300" alt="Android App Settings" src="https://github.com/user-attachments/assets/2fb591fb-e144-44da-be7d-a5e58a13bf15" />
 
 ### 🍏 iOS App
 
